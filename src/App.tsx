@@ -209,6 +209,7 @@ function App() {
           </div>
           <div className="flex flex-col gap-3 text-sm text-slate-500 sm:flex-row sm:items-center sm:gap-6">
             <span>{t("footer.maintained")}</span>
+            <span>{t("footer.copyright")}</span>
             <div className="flex items-center gap-3">
               <span>{t("footer.language")}</span>
               <LanguageSwitcher />
