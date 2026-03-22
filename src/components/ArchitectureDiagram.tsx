@@ -36,14 +36,14 @@ export function ArchitectureDiagram() {
           <div className="mx-auto h-6 w-px bg-slate-300" />
           <DiagramNode title={t("system.monitor")} />
           <div className="grid gap-4 lg:grid-cols-2">
-            <div className="relative rounded-2xl border border-slate-200 bg-white p-4">
-              <span className="absolute -top-3 left-4 rounded-full border border-slate-200 bg-slate-50 px-2 py-1 text-xs text-slate-500">
+            <div className="rounded-2xl border border-slate-200 bg-white p-4">
+              <span className="mb-3 inline-flex rounded-full border border-slate-200 bg-slate-50 px-2 py-1 text-xs text-slate-500">
                 {t("system.branchLabel")}
               </span>
               <DiagramNode title={t("system.m1")} subtle />
             </div>
-            <div className="relative rounded-2xl border border-blue-200 bg-white p-4">
-              <span className="absolute -top-3 left-4 rounded-full border border-blue-200 bg-blue-50 px-2 py-1 text-xs text-blue-700">
+            <div className="rounded-2xl border border-blue-200 bg-white p-4">
+              <span className="mb-3 inline-flex rounded-full border border-blue-200 bg-blue-50 px-2 py-1 text-xs text-blue-700">
                 {t("system.apiBadge")}
               </span>
               <DiagramNode title={t("system.m2")} accent />

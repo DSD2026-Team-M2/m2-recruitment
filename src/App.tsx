@@ -28,6 +28,11 @@ const SECTION_IDS = [
 function App() {
   const { t, i18n } = useTranslation();
   const activeSection = useActiveSection([...SECTION_IDS]);
+  const footerLogos = [
+    { src: "/images/logos/team-logo.png", alt: "DSD2026-M2 team logo", label: "DSD2026-M2", featured: true },
+    { src: "/images/logos/jlu-logo.webp", alt: "Jilin University logo", label: "JLU", featured: false },
+    { src: "/images/logos/utad-logo.jpg", alt: "UTAD logo", label: "UTAD", featured: false },
+  ];
 
   useEffect(() => {
     document.title = t("meta.title");
@@ -203,9 +208,28 @@ function App() {
 
       <footer className="border-t border-white/45 bg-white/28 backdrop-blur-xl">
         <div className="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-8 sm:px-6 lg:flex-row lg:items-center lg:justify-between lg:px-8">
-          <div>
-            <p className="text-base font-semibold text-slate-900">{t("footer.title")}</p>
-            <p className="mt-1 text-sm text-slate-500">{t("footer.subtitle")}</p>
+          <div className="space-y-4">
+            <div>
+              <p className="text-base font-semibold text-slate-900">{t("footer.title")}</p>
+              <p className="mt-1 text-sm text-slate-500">{t("footer.subtitle")}</p>
+            </div>
+            <div className="grid max-w-md grid-cols-2 gap-3">
+              {footerLogos.map((logo) => (
+                <div
+                  key={logo.label}
+                  className={`flex items-center gap-2 rounded-full border border-white/60 bg-white/55 px-3 py-2 shadow-sm ${
+                    logo.featured ? "col-span-2" : ""
+                  }`}
+                >
+                  <img
+                    src={logo.src}
+                    alt={logo.alt}
+                    className="h-8 w-8 rounded-md bg-white p-0.5 object-contain"
+                  />
+                  <span className="text-sm font-medium text-slate-700">{logo.label}</span>
+                </div>
+              ))}
+            </div>
           </div>
           <div className="flex flex-col gap-3 text-sm text-slate-500 sm:flex-row sm:items-center sm:gap-6">
             <span>{t("footer.maintained")}</span>

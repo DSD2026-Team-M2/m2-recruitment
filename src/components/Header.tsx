@@ -45,11 +45,18 @@ export function Header({ activeSection }: HeaderProps) {
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="flex min-h-16 items-center justify-between gap-4">
-          <a href="#intro" className="min-w-0">
-            <p className="truncate text-sm font-semibold uppercase tracking-[0.16em] text-slate-500">
-              {t("nav.brandSubtitle")}
-            </p>
-            <p className="truncate text-base font-semibold text-slate-950">{t("nav.brandTitle")}</p>
+          <a href="#intro" className="flex min-w-0 items-center gap-3">
+            <img
+              src="/images/logos/team-logo.png"
+              alt="DSD team logo"
+              className="h-10 w-10 flex-none rounded-full border border-white/70 object-cover shadow-sm"
+            />
+            <div className="min-w-0">
+              <p className="truncate text-sm font-semibold uppercase tracking-[0.16em] text-slate-500">
+                {t("nav.brandSubtitle")}
+              </p>
+              <p className="truncate text-base font-semibold text-slate-950">{t("nav.brandTitle")}</p>
+            </div>
           </a>
 
           <nav className="hidden items-center gap-2 lg:flex" aria-label={t("nav.primaryAria")}>

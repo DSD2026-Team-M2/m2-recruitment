@@ -11,7 +11,7 @@
   },
   "nav": {
     "brandTitle": "M2 Clinical Web Dashboard",
-    "brandSubtitle": "UTAD × JLU · DSD 2025–2026",
+    "brandSubtitle": "UTAD × JLU · DSD 2026",
     "about": "About",
     "work": "Work",
     "structure": "Structure",
@@ -146,7 +146,7 @@
     "leadLabel": "Team lead",
     "leadValue": "Yihang Li",
     "contactLabel": "Contact",
-    "contactValue": "2241461134@qq.com or known WeChat contact",
+    "contactValue": "Please use the email button below or the known WeChat contact",
     "processLabel": "How to join",
     "processValue": "No form is required at this stage. Please first contact the team lead to express your interest and provide your name; if possible, you are encouraged to include a CV. Further communication and confirmation will follow.",
     "repoLabel": "GitHub organisation",
@@ -158,7 +158,7 @@
   },
   "footer": {
     "title": "M2 Clinical Web Dashboard",
-    "subtitle": "DSD 2025–2026 · UTAD × JLU",
+    "subtitle": "DSD 2026 · UTAD × JLU",
     "maintained": "Maintained on GitHub",
     "language": "Language",
     "copyright": "© 2026 DSD2026-Team-M2 · Licensed under the MIT License"

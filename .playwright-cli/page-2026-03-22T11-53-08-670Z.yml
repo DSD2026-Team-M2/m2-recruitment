@@ -1,0 +1,254 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - link "DSD team logo UTAD × JLU · DSD 2026 M2 Clinical Web Dashboard" [ref=e7] [cursor=pointer]:
+        - /url: "#intro"
+        - img "DSD team logo" [ref=e8]
+        - generic [ref=e9]:
+          - paragraph [ref=e10]: UTAD × JLU · DSD 2026
+          - paragraph [ref=e11]: M2 Clinical Web Dashboard
+      - navigation "主导航" [ref=e12]:
+        - link "About" [ref=e13] [cursor=pointer]:
+          - /url: "#about"
+        - link "Work" [ref=e14] [cursor=pointer]:
+          - /url: "#work"
+        - link "Structure" [ref=e15] [cursor=pointer]:
+          - /url: "#structure"
+        - link "Workflow" [ref=e16] [cursor=pointer]:
+          - /url: "#workflow"
+        - link "Join" [ref=e17] [cursor=pointer]:
+          - /url: "#join"
+      - generic [ref=e18]:
+        - generic [ref=e19]: 语言
+        - generic [ref=e20]:
+          - button "Switch language to 中文" [pressed] [ref=e21] [cursor=pointer]: 中文
+          - button "Switch language to EN" [ref=e22] [cursor=pointer]: EN
+          - button "Switch language to PT" [ref=e23] [cursor=pointer]: PT
+  - main [ref=e24]:
+    - generic [ref=e26]:
+      - generic [ref=e27]:
+        - generic [ref=e28]: M2 队伍招募 · Clinical Web Dashboard
+        - generic [ref=e29]:
+          - heading "M2：把康复数据变成临床可读的信息" [level=1] [ref=e30]
+          - paragraph [ref=e31]: M2 负责构建面向医生与治疗师的临床网页端。相比患者端的即时反馈，我们更关注长期恢复趋势、历史数据分析、临床回顾与专业可视化表达。
+          - paragraph [ref=e32]: 我们要做的不只是一个网页，而是一套真正服务于专业判断的信息界面：它需要清晰、可靠、可协作，也要能够承接来自后端与 AI 模块的结果。
+      - generic [ref=e34]:
+        - paragraph [ref=e36]: 长期恢复趋势
+        - paragraph [ref=e38]: 历史记录与对比
+        - paragraph [ref=e40]: 3D 肢体重建
+        - paragraph [ref=e42]: REST API 对接
+    - generic [ref=e43]:
+      - generic [ref=e44]:
+        - heading "我们是做什么的？" [level=2] [ref=e45]
+        - paragraph [ref=e46]: M2 属于 Monitor 方向，但服务对象不是普通用户，而是医生和康复治疗师。我们的任务是把复杂的康复数据整理成适合临床阅读、追踪和比较的网页界面。
+      - generic [ref=e47]:
+        - article [ref=e48]:
+          - heading "面向专业人员" [level=3] [ref=e49]
+          - paragraph [ref=e50]: 不是“给患者看的练习提示页”，而是给医生和治疗师使用的临床 dashboard。
+        - article [ref=e51]:
+          - heading "强调长期观察" [level=3] [ref=e52]
+          - paragraph [ref=e53]: 重点不是一次动作做对没有，而是长期变化如何、恢复趋势如何、历史记录之间能否比较。
+        - article [ref=e54]:
+          - heading "连接前端与分析结果" [level=3] [ref=e55]
+          - paragraph [ref=e56]: M2 需要把后端、存储和 AI 模块提供的数据与结果，转化成清楚、可信、可解释的前端界面。
+    - generic [ref=e57]:
+      - generic [ref=e58]:
+        - heading "M2 在整个项目中的位置" [level=2] [ref=e59]
+        - paragraph [ref=e60]: 整个系统从传感器采集动作数据，经过服务端处理、分析和存储，最终由 Monitor 层呈现给不同用户。M2 负责其中面向临床人员的网页端。
+      - generic [ref=e61]:
+        - generic [ref=e63]:
+          - generic [ref=e64]: Sensor
+          - generic [ref=e66]: Server
+          - generic [ref=e68]: Monitor
+          - generic [ref=e69]:
+            - generic [ref=e70]:
+              - generic [ref=e71]: Monitor 分支
+              - generic [ref=e72]: M1：Patient Mobile App
+            - generic [ref=e73]:
+              - generic [ref=e74]: V2 → M2
+              - generic [ref=e75]: M2：Clinical Web Dashboard
+              - paragraph [ref=e76]: REST API · historical data · processed results
+        - generic [ref=e77]:
+          - paragraph [ref=e78]: M2 重点
+          - generic [ref=e79]:
+            - generic [ref=e80]: Charts
+            - generic [ref=e81]: Historical Views
+            - generic [ref=e82]: Clinical Comparison
+            - generic [ref=e83]: 3D Review
+          - paragraph [ref=e85]: V2 → M2 REST API · historical data · processed results
+    - generic [ref=e86]:
+      - generic [ref=e87]:
+        - heading "我们准备做什么" [level=2] [ref=e88]
+        - paragraph [ref=e89]: M2 的网页应当帮助医生和治疗师更快读懂患者的恢复状态，而不是把所有数据原样堆上去。核心功能更偏向“展示、比较、回顾、理解”。
+      - generic [ref=e90]:
+        - article [ref=e91]:
+          - heading "临床总览" [level=3] [ref=e92]
+          - paragraph [ref=e93]: 进入系统后快速看到患者概况、近期训练情况与需要注意的信息。
+        - article [ref=e94]:
+          - heading "长期趋势" [level=3] [ref=e95]
+          - paragraph [ref=e96]: 通过图表与时间线观察恢复过程，理解变化趋势，而不是只看某一次结果。
+        - article [ref=e97]:
+          - heading "历史对比" [level=3] [ref=e98]
+          - paragraph [ref=e99]: 对比不同时间段、不同动作或不同记录，帮助专业人员判断改善与异常。
+        - article [ref=e100]:
+          - heading "3D 可视化回顾" [level=3] [ref=e101]
+          - paragraph [ref=e102]: 以更直观的方式查看肢体动作重建结果，用于临床复核与动作分析。
+      - paragraph [ref=e103]: 这意味着 M2 的重点不仅是前端开发，还包括信息架构、数据表达和专业场景下的交互设计。
+    - generic [ref=e104]:
+      - generic [ref=e105]:
+        - heading "团队分工结构" [level=2] [ref=e106]
+        - paragraph [ref=e107]: M2 采用五人小队模式，强调跨国协作、Shadow PM 机制与互相 review / cross-test 的工作方式。
+      - generic [ref=e108]:
+        - generic [ref=e109]:
+          - article [ref=e110]:
+            - generic [ref=e111]:
+              - heading "Project Manager" [level=3] [ref=e112]
+              - generic [ref=e113]: PM
+            - paragraph [ref=e114]: 负责整体推进、节奏控制、需求对齐和对外沟通。
+          - article [ref=e115]:
+            - generic [ref=e116]:
+              - heading "Vice PM / Shadow PM" [level=3] [ref=e117]
+              - generic [ref=e118]: VPM
+            - paragraph [ref=e119]: 在另一时区承担日常衔接与异步推进，是远端团队的实际协调者。
+          - article [ref=e120]:
+            - generic [ref=e121]:
+              - heading "System Architect" [level=3] [ref=e122]
+              - generic [ref=e123]: ARCH
+            - paragraph [ref=e124]: 负责 dashboard 架构、数据可视化结构、页面信息组织与关键模板设计。
+          - article [ref=e125]:
+            - generic [ref=e126]:
+              - heading "Programmer (PT)" [level=3] [ref=e127]
+              - generic [ref=e128]: PT
+            - paragraph [ref=e129]: 偏长期恢复趋势、历史图表、临床比较视图，并参与对另一侧成员的 review。
+          - article [ref=e130]:
+            - generic [ref=e131]:
+              - heading "Programmer (CN)" [level=3] [ref=e132]
+              - generic [ref=e133]: CN
+            - paragraph [ref=e134]: 偏 3D 可视化、AI 数据整合与测试，也参与对另一侧成员的 review。
+        - generic [ref=e135]:
+          - generic [ref=e136]:
+            - paragraph [ref=e137]: 协作文化
+            - paragraph [ref=e138]: 我们希望团队不是“每个人各做各的页面”，而是形成可补位、可 review、可协作的开发方式。
+            - generic [ref=e139]:
+              - generic [ref=e140]: Review
+              - generic [ref=e141]: Cross-test
+              - generic [ref=e142]: Backup coverage
+          - paragraph [ref=e143]: Cross-review and cross-testing are part of the team culture.
+    - generic [ref=e144]:
+      - generic [ref=e145]:
+        - heading "我们如何协作" [level=2] [ref=e146]
+        - paragraph [ref=e147]: 这是一个跨国分布式开发项目，所以“协作方式”本身就是项目成功的一部分。我们既需要技术实现，也需要清晰的流程和稳定的沟通习惯。
+      - generic [ref=e148]:
+        - article [ref=e149]:
+          - generic [ref=e151]: "1"
+          - heading "Weekly Sync" [level=3] [ref=e153]
+          - paragraph [ref=e154]: 每周一次固定会议，同步进度、明确问题、安排下一阶段任务。
+        - article [ref=e155]:
+          - generic [ref=e157]: "2"
+          - heading "Async Updates" [level=3] [ref=e159]
+          - paragraph [ref=e160]: 平时以异步沟通为主，减少跨时区等待，让信息持续流动。
+        - article [ref=e161]:
+          - generic [ref=e163]: "3"
+          - heading "GitHub Workflow" [level=3] [ref=e165]
+          - paragraph [ref=e166]: 通过分支、PR、Issue 和 review 管理代码与任务，而不是口头推进。
+        - article [ref=e167]:
+          - generic [ref=e169]: "4"
+          - heading "Cross-testing" [level=3] [ref=e171]
+          - paragraph [ref=e172]: 每个 sprint 结束后互测与记录问题，保证功能不是“只写完”，而是“真的可用”。
+      - generic [ref=e173]:
+        - generic [ref=e174]: Branches
+        - generic [ref=e175]: PR Review
+        - generic [ref=e176]: Issues
+        - generic [ref=e177]: Weekly Meeting
+        - generic [ref=e178]: Shared Board
+    - generic [ref=e179]:
+      - generic [ref=e180]:
+        - heading "我们希望你是这样的人" [level=2] [ref=e181]
+        - paragraph [ref=e182]: 我们欢迎不同基础的同学加入。你不一定一开始就熟悉所有技术，但希望你愿意学习、愿意沟通、愿意对团队负责。
+      - generic [ref=e183]:
+        - generic [ref=e184]:
+          - button "Frontend" [pressed] [ref=e185] [cursor=pointer]
+          - button "Data Visualisation" [ref=e186] [cursor=pointer]
+          - button "3D / Graphics" [ref=e187] [cursor=pointer]
+          - button "API Integration" [ref=e188] [cursor=pointer]
+          - button "UI / UX" [ref=e189] [cursor=pointer]
+          - button "Coordination" [ref=e190] [cursor=pointer]
+        - generic [ref=e191]:
+          - paragraph [ref=e192]: Frontend
+          - paragraph [ref=e193]: 熟悉或愿意学习 React、TypeScript、组件化开发与前后端联调。
+      - paragraph [ref=e194]: 我们更看重责任心、表达能力与推进意识，而不是只看“你现在会多少”。
+    - generic [ref=e195]:
+      - generic [ref=e196]:
+        - heading "加入 M2，你会得到什么" [level=2] [ref=e197]
+        - paragraph [ref=e198]: M2 不只是完成课程任务的一个分组，它更像一次较完整的前端与协作工程实践。
+      - generic [ref=e199]:
+        - list [ref=e201]:
+          - listitem [ref=e202]:
+            - generic [ref=e204]: 参与真实的跨国协作流程
+          - listitem [ref=e205]:
+            - generic [ref=e207]: 使用 GitHub、PR、Issue、Review 管理开发
+          - listitem [ref=e208]:
+            - generic [ref=e210]: 接触数据可视化与专业信息表达
+          - listitem [ref=e211]:
+            - generic [ref=e213]: 练习从接口到页面的完整落地过程
+        - list [ref=e215]:
+          - listitem [ref=e216]:
+            - generic [ref=e218]: 学习如何把复杂数据做成清楚界面
+          - listitem [ref=e219]:
+            - generic [ref=e221]: 练习跨时区沟通与任务推进
+          - listitem [ref=e222]:
+            - generic [ref=e224]: 参与一个更接近真实团队的软件开发流程
+          - listitem [ref=e225]:
+            - generic [ref=e227]: 产出一个可以真正展示的项目网页与团队成果
+      - paragraph [ref=e228]: 如果你想学的不只是“写一个页面”，而是“如何在团队中把页面做成系统的一部分”，那么 M2 会是一个很好的位置。
+    - generic [ref=e230]:
+      - generic [ref=e231]:
+        - paragraph [ref=e232]: 欢迎加入 M2
+        - heading "欢迎加入 M2" [level=2] [ref=e233]
+        - paragraph [ref=e234]: 如果你对临床 dashboard、数据可视化、前端工程与跨国协作等方向感兴趣，欢迎申请加入 M2。现阶段可先联系队长表达加入意向，并提交姓名信息；如方便，也欢迎一并附上个人简历，后续再根据情况进一步沟通。
+        - generic [ref=e235]:
+          - link "通过邮件联系队长" [ref=e236] [cursor=pointer]:
+            - /url: mailto:2241461134@qq.com
+          - link "查看 GitHub 组织" [ref=e237] [cursor=pointer]:
+            - /url: https://github.com/DSD2026-Team-M2
+      - generic [ref=e239]:
+        - generic [ref=e240]:
+          - paragraph [ref=e241]: 队长
+          - paragraph [ref=e242]: Yihang Li
+        - generic [ref=e243]:
+          - paragraph [ref=e244]: 联系方式
+          - paragraph [ref=e245]: 请使用下方邮件按钮或已知 WeChat 联系
+        - generic [ref=e246]:
+          - paragraph [ref=e247]: 加入方式
+          - paragraph [ref=e248]: 本阶段暂不使用表单。请先联系队长表达加入意向，并提交姓名信息；如条件允许，建议同时附上个人简历，后续将再作进一步沟通与确认。
+        - generic [ref=e249]:
+          - paragraph [ref=e250]: GitHub 组织
+          - paragraph [ref=e251]: https://github.com/DSD2026-Team-M2
+        - generic [ref=e252]:
+          - paragraph [ref=e253]: 截止时间
+          - paragraph [ref=e254]: UTC+0 23:00 2026-03-24
+  - contentinfo [ref=e255]:
+    - generic [ref=e256]:
+      - generic [ref=e257]:
+        - generic [ref=e258]:
+          - paragraph [ref=e259]: M2 Clinical Web Dashboard
+          - paragraph [ref=e260]: DSD 2026 · UTAD × JLU
+        - generic [ref=e261]:
+          - generic [ref=e262]:
+            - img "DSD2026-M2 team logo" [ref=e263]
+            - generic [ref=e264]: DSD2026-M2
+          - generic [ref=e265]:
+            - img "Jilin University logo" [ref=e266]
+            - generic [ref=e267]: JLU
+          - generic [ref=e268]:
+            - img "UTAD logo" [ref=e269]
+            - generic [ref=e270]: UTAD
+      - generic [ref=e271]:
+        - generic [ref=e272]: Maintained on GitHub
+        - generic [ref=e273]: © 2026 DSD2026-Team-M2 · 基于 MIT License 开源
+        - generic [ref=e274]:
+          - generic [ref=e275]: 语言
+          - generic [ref=e276]:
+            - button "Switch language to 中文" [pressed] [ref=e277] [cursor=pointer]: 中文
+            - button "Switch language to EN" [ref=e278] [cursor=pointer]: EN
+            - button "Switch language to PT" [ref=e279] [cursor=pointer]: PT
