@@ -12,6 +12,7 @@ import { RoleCard } from "./components/RoleCard";
 import { SectionTitle } from "./components/SectionTitle";
 import { WorkflowTimeline } from "./components/WorkflowTimeline";
 import { useActiveSection } from "./hooks/useActiveSection";
+import { assetUrl } from "./utils/assetUrl";
 
 const SECTION_IDS = [
   "intro",
@@ -29,9 +30,24 @@ function App() {
   const { t, i18n } = useTranslation();
   const activeSection = useActiveSection([...SECTION_IDS]);
   const footerLogos = [
-    { src: "/images/logos/team-logo.png", alt: "DSD2026-M2 team logo", label: "DSD2026-M2", featured: true },
-    { src: "/images/logos/jlu-logo.webp", alt: "Jilin University logo", label: "JLU", featured: false },
-    { src: "/images/logos/utad-logo.jpg", alt: "UTAD logo", label: "UTAD", featured: false },
+    {
+      src: assetUrl("images/logos/team-logo.png"),
+      alt: "DSD2026-M2 team logo",
+      label: "DSD2026-M2",
+      featured: true,
+    },
+    {
+      src: assetUrl("images/logos/jlu-logo.webp"),
+      alt: "Jilin University logo",
+      label: "JLU",
+      featured: false,
+    },
+    {
+      src: assetUrl("images/logos/utad-logo.jpg"),
+      alt: "UTAD logo",
+      label: "UTAD",
+      featured: false,
+    },
   ];
 
   useEffect(() => {

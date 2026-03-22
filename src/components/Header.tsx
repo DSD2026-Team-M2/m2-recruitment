@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 
 import { LanguageSwitcher } from "./LanguageSwitcher";
+import { assetUrl } from "../utils/assetUrl";
 
 type HeaderProps = {
   activeSection: string;
@@ -11,6 +12,7 @@ export function Header({ activeSection }: HeaderProps) {
   const { t } = useTranslation();
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const teamLogoSrc = assetUrl("images/logos/team-logo.png");
 
   useEffect(() => {
     const onScroll = (): void => {
@@ -47,8 +49,8 @@ export function Header({ activeSection }: HeaderProps) {
         <div className="flex min-h-16 items-center justify-between gap-4">
           <a href="#intro" className="flex min-w-0 items-center gap-3">
             <img
-              src="/images/logos/team-logo.png"
-              alt="DSD team logo"
+              src={teamLogoSrc}
+              alt="DSD2026-M2 team logo"
               className="h-10 w-10 flex-none rounded-full border border-white/70 object-cover shadow-sm"
             />
             <div className="min-w-0">
