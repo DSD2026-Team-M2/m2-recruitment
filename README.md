@@ -50,3 +50,7 @@
 4. 配置域名和 HTTPS。
 
 如果后续接入 API，也可以继续保留这个前端作为静态部署，再把接口反向代理到后端服务。
+
+## License
+
+This project is released under the MIT License. See `LICENSE`.
