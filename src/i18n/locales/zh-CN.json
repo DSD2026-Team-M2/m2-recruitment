@@ -9,6 +9,13 @@
     "viewRepo": "查看仓库",
     "comingSoon": "待填"
   },
+  "links": {
+    "quickTitle": "快捷链接",
+    "portal": "Portal",
+    "mainPage": "Main Page",
+    "recruitment": "Recruitment",
+    "repo": "repo"
+  },
   "nav": {
     "brandTitle": "M2 Clinical Web Dashboard",
     "brandSubtitle": "UTAD × JLU · DSD 2026",
@@ -18,6 +25,9 @@
     "workflow": "Workflow",
     "join": "Join",
     "language": "语言",
+    "bionic": "仿生阅读",
+    "bionicHint": "为较长的英文段落启用仿生阅读强调",
+    "bionicAria": "切换较长英文段落的仿生阅读模式",
     "menu": "菜单",
     "toggleMenu": "切换导航菜单",
     "primaryAria": "主导航",

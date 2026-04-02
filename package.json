@@ -12,7 +12,8 @@
     "i18next": "^25.1.2",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
-    "react-i18next": "^15.5.2"
+    "react-i18next": "^15.5.2",
+    "text-vide": "^1.8.4"
   },
   "devDependencies": {
     "@types/react": "^19.1.2",

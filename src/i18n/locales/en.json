@@ -9,6 +9,13 @@
     "viewRepo": "View repository",
     "comingSoon": "To be added"
   },
+  "links": {
+    "quickTitle": "Quick links",
+    "portal": "Portal",
+    "mainPage": "Main Page",
+    "recruitment": "Recruitment",
+    "repo": "repo"
+  },
   "nav": {
     "brandTitle": "M2 Clinical Web Dashboard",
     "brandSubtitle": "UTAD × JLU · DSD 2026",
@@ -18,6 +25,9 @@
     "workflow": "Workflow",
     "join": "Join",
     "language": "Language",
+    "bionic": "Bionic",
+    "bionicHint": "Emphasise longer English paragraphs with bionic reading",
+    "bionicAria": "Toggle bionic reading for longer English paragraphs",
     "menu": "Menu",
     "toggleMenu": "Toggle navigation menu",
     "primaryAria": "Primary navigation",

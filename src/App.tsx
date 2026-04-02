@@ -7,6 +7,7 @@ import { FitTabs } from "./components/FitTabs";
 import { Header } from "./components/Header";
 import { InfoCard } from "./components/InfoCard";
 import { LanguageSwitcher } from "./components/LanguageSwitcher";
+import { ReadableText } from "./components/ReadableText";
 import { RevealOnScroll } from "./components/RevealOnScroll";
 import { RoleCard } from "./components/RoleCard";
 import { SectionTitle } from "./components/SectionTitle";
@@ -29,6 +30,12 @@ const SECTION_IDS = [
 function App() {
   const { t, i18n } = useTranslation();
   const activeSection = useActiveSection([...SECTION_IDS]);
+  const externalLinks = [
+    { label: t("links.portal"), href: "https://dsd2026-team-m2.github.io/project-portal/" },
+    { label: t("links.mainPage"), href: "https://dsd2026-team-m2.github.io/project-main-web/#/p/p-001/trends" },
+    { label: t("links.recruitment"), href: "https://dsd2026-team-m2.github.io/m2-recruitment/" },
+    { label: t("links.repo"), href: "https://github.com/DSD2026-Team-M2" },
+  ];
   const footerLogos = [
     {
       src: assetUrl("images/logos/team-logo.png"),
@@ -89,21 +96,27 @@ function App() {
     <div className="min-h-screen bg-transparent text-slate-900">
       <Header activeSection={activeSection} />
 
-      <main className="mx-auto flex max-w-6xl flex-col gap-6 px-4 pb-16 pt-24 sm:px-6 lg:px-8">
-        <RevealOnScroll as="section" id="intro" className="section-shell overflow-hidden p-6 sm:p-8">
+      <main className="mx-auto flex max-w-6xl flex-col gap-7 px-4 pb-16 pt-24 sm:px-6 lg:px-8">
+        <RevealOnScroll as="section" id="intro" className="section-shell overflow-hidden p-6 sm:p-10">
           <div className="grid gap-8 lg:grid-cols-[1.35fr_0.95fr] lg:items-start">
             <div className="space-y-5">
               <span className="chip border-blue-200 bg-blue-50 text-blue-700">{t("intro.badge")}</span>
               <div className="space-y-4">
-                <h1 className="max-w-3xl text-3xl font-semibold tracking-tight text-slate-950 sm:text-4xl">
+                <h1 className="max-w-3xl text-4xl font-semibold tracking-tight text-slate-950 sm:text-5xl">
                   {t("intro.title")}
                 </h1>
-                <p className="max-w-3xl text-base leading-7 text-slate-600 sm:text-lg">{t("intro.p1")}</p>
-                <p className="max-w-3xl text-base leading-7 text-slate-600">{t("intro.p2")}</p>
+                <ReadableText className="max-w-2xl reading-lead" minWordsForBionic={12}>
+                  {t("intro.p1")}
+                </ReadableText>
+                <div className="highlight-panel max-w-2xl px-5 py-4">
+                  <ReadableText className="reading-body sm:text-[1.02rem]" minWordsForBionic={12}>
+                    {t("intro.p2")}
+                  </ReadableText>
+                </div>
               </div>
             </div>
 
-            <div className="glass-panel rounded-2xl p-5">
+            <div className="glass-panel rounded-[2rem] p-5 sm:p-6">
               <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-1">
                 {[t("intro.chip1"), t("intro.chip2"), t("intro.chip3"), t("intro.chip4")].map((item, index) => (
                   <div
@@ -111,9 +124,27 @@ function App() {
                     className="glass-panel rounded-2xl p-4 transition delay-75 duration-300 hover:-translate-y-1"
                     style={{ transitionDelay: `${index * 60}ms` }}
                   >
-                    <p className="text-sm font-medium text-slate-700">{item}</p>
+                    <p className="text-sm font-medium leading-6 text-slate-700">{item}</p>
                   </div>
                 ))}
+              </div>
+              <div className="mt-4 rounded-2xl border border-white/70 bg-white/72 p-4">
+                <p className="text-xs font-semibold uppercase tracking-[0.18em] text-slate-500">
+                  {t("links.quickTitle")}
+                </p>
+                <div className="mt-3 grid gap-2 sm:grid-cols-2 lg:grid-cols-2">
+                  {externalLinks.map((link) => (
+                    <a
+                      key={link.label}
+                      href={link.href}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="rounded-2xl border border-slate-200 bg-white/90 px-4 py-3 text-sm font-medium text-slate-700 transition hover:-translate-y-0.5 hover:border-slate-300 hover:text-slate-950"
+                    >
+                      {link.label}
+                    </a>
+                  ))}
+                </div>
               </div>
             </div>
           </div>
@@ -140,9 +171,11 @@ function App() {
               <InfoCard key={card.title} title={card.title} description={card.description} delay={index * 70} />
             ))}
           </div>
-          <p className="glass-panel mt-6 rounded-2xl border-dashed px-4 py-4 text-sm leading-6 text-slate-600">
-            {t("work.footnote")}
-          </p>
+          <div className="highlight-panel mt-6 border-dashed px-4 py-4">
+            <ReadableText className="reading-note" minWordsForBionic={12}>
+              {t("work.footnote")}
+            </ReadableText>
+          </div>
         </RevealOnScroll>
 
         <RevealOnScroll as="section" id="structure" className="section-shell p-6 sm:p-8">
@@ -164,7 +197,9 @@ function App() {
                 <p className="text-sm font-semibold uppercase tracking-[0.18em] text-slate-500">
                   {t("structure.cultureTitle")}
                 </p>
-                <p className="mt-3 text-base leading-7 text-slate-700">{t("structure.extra")}</p>
+                <ReadableText className="mt-3 reading-body sm:text-[1.02rem]" minWordsForBionic={12}>
+                  {t("structure.extra")}
+                </ReadableText>
                 <div className="mt-5 flex flex-wrap gap-2">
                   <span className="chip">{t("structure.tag1")}</span>
                   <span className="chip">{t("structure.tag2")}</span>
@@ -193,7 +228,9 @@ function App() {
         <RevealOnScroll as="section" id="fit" className="section-shell p-6 sm:p-8">
           <SectionTitle title={t("fit.title")} description={t("fit.lead")} />
           <FitTabs />
-          <p className="mt-6 text-sm leading-6 text-slate-500">{t("fit.footnote")}</p>
+          <ReadableText className="mt-6 reading-note" minWordsForBionic={12}>
+            {t("fit.footnote")}
+          </ReadableText>
         </RevealOnScroll>
 
         <RevealOnScroll as="section" id="benefits" className="section-shell p-6 sm:p-8">
@@ -203,18 +240,25 @@ function App() {
               <div key={columnIndex} className="glass-panel rounded-3xl p-5">
                 <ul className="space-y-3">
                   {column.map((item) => (
-                    <li key={item} className="glass-panel flex items-start gap-3 rounded-2xl px-4 py-3 text-sm text-slate-700">
+                    <li
+                      key={item}
+                      className="glass-panel flex items-start gap-3 rounded-2xl px-4 py-3 text-sm text-slate-700"
+                    >
                       <span className="mt-1 h-2.5 w-2.5 flex-none rounded-full bg-teal-600" />
-                      <span className="leading-6">{item}</span>
+                      <ReadableText as="span" className="reading-body" minWordsForBionic={12}>
+                        {item}
+                      </ReadableText>
                     </li>
                   ))}
                 </ul>
               </div>
             ))}
           </div>
-          <p className="glass-panel mt-6 rounded-2xl border-blue-100 px-4 py-4 text-sm leading-6 text-slate-700">
-            {t("benefits.closing")}
-          </p>
+          <div className="highlight-panel mt-6 border-blue-100 px-4 py-4">
+            <ReadableText className="reading-body sm:text-[1.02rem]" minWordsForBionic={12}>
+              {t("benefits.closing")}
+            </ReadableText>
+          </div>
         </RevealOnScroll>
 
         <RevealOnScroll as="section" id="join" className="section-shell p-6 sm:p-8">
@@ -233,7 +277,7 @@ function App() {
               {footerLogos.map((logo) => (
                 <div
                   key={logo.label}
-                  className={`flex items-center gap-2 rounded-full border border-white/60 bg-white/55 px-3 py-2 shadow-sm ${
+                  className={`flex items-center gap-2 rounded-full border border-white/60 bg-white/60 px-3 py-2 shadow-sm ${
                     logo.featured ? "col-span-2" : ""
                   }`}
                 >

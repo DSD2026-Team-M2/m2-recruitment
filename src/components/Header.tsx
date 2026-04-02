@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 
+import { BionicReadingToggle } from "./BionicReadingToggle";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import { assetUrl } from "../utils/assetUrl";
 
@@ -9,10 +10,11 @@ type HeaderProps = {
 };
 
 export function Header({ activeSection }: HeaderProps) {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const teamLogoSrc = assetUrl("images/logos/team-logo.png");
+  const isEnglish = (i18n.resolvedLanguage ?? i18n.language).startsWith("en");
 
   useEffect(() => {
     const onScroll = (): void => {
@@ -74,6 +76,7 @@ export function Header({ activeSection }: HeaderProps) {
           </nav>
 
           <div className="hidden items-center gap-3 lg:flex">
+            <BionicReadingToggle />
             <span className="text-sm text-slate-500">{t("nav.language")}</span>
             <LanguageSwitcher />
           </div>
@@ -102,7 +105,12 @@ export function Header({ activeSection }: HeaderProps) {
                 </a>
               ))}
             </nav>
-            <div className="mt-4 flex items-center justify-between">
+            {isEnglish ? (
+              <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+                <BionicReadingToggle />
+              </div>
+            ) : null}
+            <div className="mt-3 flex items-center justify-between">
               <span className="text-sm text-slate-500">{t("nav.language")}</span>
               <LanguageSwitcher />
             </div>

@@ -1,4 +1,3 @@
-import { useTransition } from "react";
 import { useTranslation } from "react-i18next";
 
 import { changeAppLanguage } from "../i18n";
@@ -12,12 +11,9 @@ const LANGUAGE_LABELS: Record<SupportedLanguage, string> = {
 
 export function LanguageSwitcher() {
   const { i18n } = useTranslation();
-  const [, startTransition] = useTransition();
 
   const handleChange = (language: SupportedLanguage): void => {
-    startTransition(() => {
-      void changeAppLanguage(language);
-    });
+    void changeAppLanguage(language);
   };
 
   return (

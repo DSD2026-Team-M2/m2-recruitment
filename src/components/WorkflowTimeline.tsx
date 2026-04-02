@@ -1,5 +1,7 @@
 import { useTranslation } from "react-i18next";
 
+import { ReadableText } from "./ReadableText";
+
 export function WorkflowTimeline() {
   const { t } = useTranslation();
 
@@ -15,7 +17,7 @@ export function WorkflowTimeline() {
       {steps.map((step, index) => (
         <article
           key={step.title}
-          className="relative rounded-3xl border border-slate-200 bg-slate-50 p-5 shadow-sm transition hover:-translate-y-1"
+          className="card-hover relative rounded-3xl border border-white/70 bg-white/80 p-6 shadow-sm"
         >
           <div className="mb-4 flex items-center gap-3">
             <span className="flex h-9 w-9 items-center justify-center rounded-full bg-slate-900 text-sm font-semibold text-white">
@@ -23,8 +25,8 @@ export function WorkflowTimeline() {
             </span>
             <div className="h-px flex-1 bg-slate-200" />
           </div>
-          <h3 className="text-lg font-semibold text-slate-900">{step.title}</h3>
-          <p className="mt-3 text-sm leading-6 text-slate-600">{step.description}</p>
+          <h3 className="text-lg font-semibold tracking-tight text-slate-950">{step.title}</h3>
+          <ReadableText className="mt-3 reading-body">{step.description}</ReadableText>
         </article>
       ))}
     </div>

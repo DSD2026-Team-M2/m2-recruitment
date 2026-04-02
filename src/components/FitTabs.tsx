@@ -1,6 +1,8 @@
 import { useDeferredValue, useState } from "react";
 import { useTranslation } from "react-i18next";
 
+import { ReadableText } from "./ReadableText";
+
 type FitItem = {
   key: string;
   label: string;
@@ -22,7 +24,7 @@ export function FitTabs() {
   const activeItem = items.find((item) => item.key === deferredActiveKey) ?? items[0];
 
   return (
-    <div className="mt-6 grid gap-5 lg:grid-cols-[0.95fr_1.05fr]">
+    <div className="mt-6 grid gap-5 lg:grid-cols-[0.92fr_1.08fr]">
       <div className="flex flex-wrap gap-2">
         {items.map((item) => {
           const isActive = item.key === activeKey;
@@ -31,10 +33,10 @@ export function FitTabs() {
             <button
               key={item.key}
               type="button"
-              className={`rounded-full border px-4 py-2 text-sm transition ${
+              className={`rounded-full border px-4 py-2.5 text-sm font-medium transition ${
                 isActive
-                  ? "border-slate-900 bg-slate-900 text-white"
-                  : "border-slate-200 bg-slate-50 text-slate-700 hover:border-slate-300 hover:bg-white"
+                  ? "border-slate-900 bg-slate-900 text-white shadow-sm"
+                  : "border-slate-200 bg-white/80 text-slate-700 hover:border-slate-300 hover:bg-white"
               }`}
               aria-pressed={isActive}
               onClick={() => setActiveKey(item.key)}
@@ -47,10 +49,12 @@ export function FitTabs() {
 
       <div
         key={activeItem.key}
-        className="rounded-3xl border border-slate-200 bg-slate-50 p-5 transition duration-300 motion-reduce:transition-none"
+        className="rounded-[2rem] border border-white/70 bg-white/80 p-6 shadow-sm transition duration-300 motion-reduce:transition-none"
       >
-        <p className="text-sm font-semibold uppercase tracking-[0.18em] text-slate-500">{activeItem.label}</p>
-        <p className="mt-3 text-base leading-7 text-slate-700">{activeItem.description}</p>
+        <p className="text-xs font-semibold uppercase tracking-[0.18em] text-slate-500">{activeItem.label}</p>
+        <ReadableText className="mt-4 reading-lead" minWordsForBionic={12}>
+          {activeItem.description}
+        </ReadableText>
       </div>
     </div>
   );
